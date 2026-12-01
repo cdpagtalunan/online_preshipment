@@ -55,6 +55,7 @@
                                         <table id="tbl_whse_preshipment" class="table table-sm table-bordered table-striped table-hover dt-responsive nowrap" style="width: 100%; min-width: 10%">
                                             <thead>
                                                 <tr>
+                                                    <th>Action</th>
                                                     <th>Status</th>
                                                     <th>Date</th>
                                                     <th>Station</th>
@@ -62,7 +63,6 @@
                                                     <th>Shipment Date</th>
                                                     <th>Destination</th>
                                                     <th>Transfer Date and Time</th>
-                                                    <th>Action</th>
                                                 </tr>
                                             </thead>
                                             
@@ -75,6 +75,7 @@
                                         <table id="tbl_whse_preshipment_done" class="table table-sm table-bordered table-striped table-hover dt-responsive nowrap" style="width: 100%; min-width: 10%">
                                             <thead>
                                                 <tr>
+                                                    <th>Action</th>
                                                     <th>Status</th>
                                                     <th>Date</th>
                                                     <th>Station</th>
@@ -82,7 +83,6 @@
                                                     <th>Shipment Date</th>
                                                     <th>Destination</th>
                                                     <th>Transfer Date and Time</th>
-                                                    <th>Action</th>
                                                 </tr>
                                             </thead>
                                             
@@ -97,6 +97,7 @@
                                         <table id="tbl_whs_preshipment_for_receive" class="table table-sm table-bordered table-striped table-hover dt-responsive nowrap" style="width: 100%; min-width: 10%">
                                             <thead>
                                                 <tr>
+                                                    <th>Action</th>
                                                     <th>Status</th>
                                                     <th>Date</th>
                                                     <th>Station</th>
@@ -104,7 +105,6 @@
                                                     <th>Shipment Date</th>
                                                     <th>Destination</th>
                                                     <th>Transfer Date and Time</th>
-                                                    <th>Action</th>
                                                 </tr>
                                             </thead>
                                             
@@ -118,6 +118,7 @@
                                         <table id="tbl_whs_preshipment_received" class="table table-sm table-bordered table-striped table-hover dt-responsive nowrap" style="width: 100%; min-width: 10%">
                                             <thead>
                                                 <tr>
+                                                    <th>Action</th>
                                                     <th>Status</th>
                                                     <th>Date</th>
                                                     <th>Station</th>
@@ -125,7 +126,6 @@
                                                     <th>Shipment Date</th>
                                                     <th>Destination</th>
                                                     <th>Transfer Date and Time</th>
-                                                    <th>Action</th>
                                                 </tr>
                                             </thead>
                                             

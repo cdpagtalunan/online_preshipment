@@ -228,14 +228,13 @@ class MHPreshipmentController extends Controller
                 RapidPreshipment::where('Packing_List_CtrlNo', $request->packingCtrlNo)
                 ->update([ // The update method expects an array of column and value pairs representing the columns that should be updated.
                     'rapidx_MHChecking' => '2',
-                    'has_invalid'       => '0'
+                    'has_invalid'       => '0',
+                    'LastUpdate' => NOW(),
+                    'Username' => $_SESSION['rapidx_username']
                 ]);
 
                 return response()->json(['result' => "1"]);
 
-
-
-                return $test;
             }
             catch(\Exception $e) {
 
@@ -272,7 +271,7 @@ class MHPreshipmentController extends Controller
         }
 
 
-        // $to_email = ['cbretusto@pricon.ph'];
+        // $to_email = ['cpagtalunan@pricon.ph'];
         // $cc_email = ['cpagtalunan@pricon.ph'];
         // return $cc_email;
 
@@ -292,7 +291,7 @@ class MHPreshipmentController extends Controller
             $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
             $message->subject("Online Preshipment for Inspection-".$packing_ctrl_num);
         });
 
@@ -321,10 +320,10 @@ class MHPreshipmentController extends Controller
         ->where('logdel', 0)
         ->orderBy('fk_preshipment_id', 'DESC')
         ->get();
-        
+
         $preshipment = collect($preshipment1)->whereBetween('preshipment.Date', [$request->dateFrom, $request->dateTo])->flatten(1);
 
-        
+
 
         return DataTables::of($preshipment)
         ->addColumn('action', function($preshipment) {
@@ -530,7 +529,7 @@ class MHPreshipmentController extends Controller
             // $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Invalid Scanning Alert");
         });
