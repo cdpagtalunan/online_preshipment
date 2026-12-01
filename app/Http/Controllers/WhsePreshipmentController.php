@@ -212,7 +212,7 @@ class WhsePreshipmentController extends Controller
         $data = array('data' => $preshipment_details, 'product_line' => $product_line_details);
 
 
-        // $to_email = ['cbretusto@pricon.ph'];
+        // $to_email = ['cpagtalunan@pricon.ph'];
         // $cc_email = ['cpagtalunan@pricon.ph'];
 
 
@@ -220,7 +220,7 @@ class WhsePreshipmentController extends Controller
             $message->to($to_email);
             $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Online Preshipment for ".$product_line_details."-WHSE Acceptance-".$packing_ctrl_num);
         });
@@ -510,7 +510,7 @@ class WhsePreshipmentController extends Controller
             $cc_email[] = $get_cc_email->email;
         }
 
-        // $to_email = ['cbretusto@pricon.ph'];
+        // $to_email = ['cpagtalunan@pricon.ph'];
         // $cc_email = ['cpagtalunan@pricon.ph'];
 
 
@@ -518,7 +518,7 @@ class WhsePreshipmentController extends Controller
             $message->to($to_email);
             $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Online Preshipment for Material Handler Invoice-".$packing_ctrl_num);
         });
@@ -675,7 +675,7 @@ class WhsePreshipmentController extends Controller
             $cc_email[] = $get_cc_email->email;
         }
 
-        // $to_email = ['cbretusto@pricon.ph'];
+        // $to_email = ['cpagtalunan@pricon.ph'];
         // $cc_email = ['cpagtalunan@pricon.ph'];
 
 
@@ -684,7 +684,7 @@ class WhsePreshipmentController extends Controller
             $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Online Preshipment for Superior's Approval-".$packing_ctrl_num);
         });
@@ -825,7 +825,7 @@ class WhsePreshipmentController extends Controller
             $cc_email[] = $get_cc_email->email;
         }
 
-        // $to_email = ['cbretusto@pricon.ph'];
+        // $to_email = ['cpagtalunan@pricon.ph'];
         // $cc_email = ['cpagtalunan@pricon.ph'];
 
 
@@ -834,7 +834,7 @@ class WhsePreshipmentController extends Controller
             $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Online Preshipment ".$product_line_details."-WHSE Superior Approval-".$packing_ctrl_num);
         });
@@ -896,7 +896,7 @@ class WhsePreshipmentController extends Controller
         //     $cc_email[] = $get_cc_email->email;
         // }
 
-        // // // // $to_email = ['cbretusto@pricon.ph'];
+        // // // // $to_email = ['cpagtalunan@pricon.ph'];
         // // // // $cc_email = ['cpagtalunan@pricon.ph'];
         $preshipment_details = RapidPreshipment::where('Packing_List_CtrlNo', $get_preshipment_fk_id->preshipment->Packing_List_CtrlNo)
         ->where('logdel', 0)
@@ -915,7 +915,7 @@ class WhsePreshipmentController extends Controller
             // $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Online Preshipment Supervisor Disapprove-".$packing_ctrl_num);
         });
@@ -1117,7 +1117,7 @@ class WhsePreshipmentController extends Controller
             $cc_email[] = $get_cc_email->email;
         }
 
-        // // // $to_email = ['cbretusto@pricon.ph'];
+        // // // $to_email = ['cpagtalunan@pricon.ph'];
         // // // $cc_email = ['cpagtalunan@pricon.ph'];
         $preshipment_details = RapidPreshipment::where('Packing_List_CtrlNo', $get_preshipment_fk_id->preshipment->Packing_List_CtrlNo)
         ->where('logdel', 0)
@@ -1134,7 +1134,7 @@ class WhsePreshipmentController extends Controller
             $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Online Preshipment PPS WHSE Disapprove-".$packing_ctrl_num);
         });
@@ -1190,7 +1190,7 @@ class WhsePreshipmentController extends Controller
             $cc_email[] = $get_cc_email->email;
         }
 
-        // // // $to_email = ['cbretusto@pricon.ph'];
+        // // // $to_email = ['cpagtalunan@pricon.ph'];
         // // // $cc_email = ['cpagtalunan@pricon.ph'];
         $preshipment_details = RapidPreshipment::where('Packing_List_CtrlNo', $get_preshipment_fk_id->preshipment->Packing_List_CtrlNo)
         ->where('logdel', 0)
@@ -1207,7 +1207,7 @@ class WhsePreshipmentController extends Controller
             $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Online Preshipment ".$department." Disapprove-".$packing_ctrl_num);
         });
@@ -1399,7 +1399,7 @@ class WhsePreshipmentController extends Controller
             // $message->cc($cc_email);
             // $message->bcc('cpagtalunan@pricon.ph');
             $message->bcc('mrronquez@pricon.ph');
-            $message->bcc('cbretusto@pricon.ph');
+            $message->bcc('cpagtalunan@pricon.ph');
 
             $message->subject("Invalid Scanning Alert");
         });
@@ -1554,7 +1554,8 @@ class WhsePreshipmentController extends Controller
                     $result['result'] = 1;
                     $result['msg'] = "Please check QTY DISCREPANCY.";
                 }
-                else if($variance == 0 && $wbs_details[0]->status == 'X'){ // No Variance and status is closed
+                // else if($variance == 0 && $wbs_details[0]->status == 'X'){ // No Variance and status is closed
+                else if($variance == 0){ // No Variance and status is closed
                     $result['result'] = 0;
                     $result['msg'] = "Status is closed and no variance";
                 }

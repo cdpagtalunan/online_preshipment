@@ -293,7 +293,7 @@ class QCPreshipmentController extends Controller
                     $cc_email[] = $get_cc_email->email;
                 }
 
-                // // // $to_email = ['cbretusto@pricon.ph'];
+                // // // $to_email = ['cpagtalunan@pricon.ph'];
                 // // // $cc_email = ['cpagtalunan@pricon.ph'];
                 $preshipment_details = RapidPreshipment::where('Packing_List_CtrlNo', $request->packingCtrlNo)
                 ->where('logdel', 0)
@@ -309,7 +309,7 @@ class QCPreshipmentController extends Controller
                     $message->cc($cc_email);
                     // $message->bcc('cpagtalunan@pricon.ph');
                     $message->bcc('mrronquez@pricon.ph');
-                    $message->bcc('cbretusto@pricon.ph');
+                    $message->bcc('cpagtalunan@pricon.ph');
 
                     $message->subject("Online Preshipment QC Disapprove-".$packing_ctrl_num);
                 });
@@ -372,16 +372,17 @@ class QCPreshipmentController extends Controller
             For checked_by in DB.
             to be reflected on preshipment export "checked by" column.
             static based on rapidx id.
-            // 107 - Milly Laural - PPS CN
-            // 134 - Henry D. De Guzman - PPS TS & STAMPING
-            // 112 - Nolasco Mendoza - PPS GRINDING
-            // 29 - Jo Cahilig - PPS GRINDING BURNIN
+            107 - Milly Laural - PPS CN
+            134 - Henry D. De Guzman - PPS TS & STAMPING
+            112 - Nolasco Mendoza - PPS GRINDING
+            29 - Jo Cahilig - PPS GRINDING BURNIN
         */
-        $pps_ts = array('CARLO','CHRISTIAN','CHE','ALLEN','KYLE'); // 134 - Henry D. De Guzman
-        $pps_cn = array('ENRICO','MHALOU', 'INTON'); // 107 - Milly Laural
-        $pps_grinding = array('MAE ANN','JAYVEE','LUZ'); // 112 - Nolasco Mendoza
+        $pps_ts = array('CARLO','KYLE'); // 134 - Henry D. De Guzman
+        $pps_cn = array('MHALOU', 'THESS', 'PAULEEN'); // 107 - Milly Laural
+        $mlly = array('MILLY'); // 80 - Alice Rivero
+        $pps_grinding = array('MAE ANN', 'JESSICA', 'SHERYL', 'JENNY', 'MICHAELLA', 'CARLO'); // 725 - IREESH
         $pps_grinding_burn_in = array('KATE'); // 29 - Jo Cahilig
-        $pps_stamping = array('CHAN','MARK','ALBIE','JAYSON','ADRIAN','ARNEL','KERWIN'); // 134 - Henry D. De Guzman
+        $pps_stamping = array('MARK','ALBIE','ARNEL', 'JOHN RAY', 'JAYSTAR'); // 931 - Anika L. Rañola
         $checked_by = "";
 
         if(in_array(strtoupper($getList[0]->PackedBy),$pps_ts)){
@@ -394,7 +395,12 @@ class QCPreshipmentController extends Controller
         }
         else if(in_array(strtoupper($getList[0]->PackedBy),$pps_grinding)){
             // return "pps_grinding";
-            $checked_by = "112";
+            // $checked_by = "112";
+            $checked_by = "725";
+        }
+        else if(in_array(strtoupper($getList[0]->PackedBy),$mlly)){
+            // return "pps_grinding";
+            $checked_by = "80";
         }
         else if(in_array(strtoupper($getList[0]->PackedBy),$pps_grinding_burn_in)){
             // return "pps_grinding_burn_in";
@@ -402,7 +408,8 @@ class QCPreshipmentController extends Controller
         }
         else if(in_array(strtoupper($getList[0]->PackedBy),$pps_stamping)){
             // return "pps_stamping";
-            $checked_by = "134";
+            // $checked_by = "134";
+            $checked_by = "931";
         }
 
 
@@ -475,7 +482,7 @@ class QCPreshipmentController extends Controller
                 $cc_email[] = $get_cc_email->email;
             }
 
-            // $to_email = ['cbretusto@pricon.ph'];
+            // $to_email = ['cpagtalunan@pricon.ph'];
             // $cc_email = ['cpagtalunan@pricon.ph'];
 
 
@@ -484,7 +491,7 @@ class QCPreshipmentController extends Controller
                 $message->cc($cc_email);
                 // $message->bcc('cpagtalunan@pricon.ph');
                 $message->bcc('mrronquez@pricon.ph');
-                $message->bcc('cbretusto@pricon.ph');
+                $message->bcc('cpagtalunan@pricon.ph');
 
                 $message->subject("Online Preshipment for PPS-WHSE Acceptance-".$packing_ctrl_num);
             });
@@ -550,7 +557,7 @@ class QCPreshipmentController extends Controller
                 $cc_email[] = $get_cc_email->email;
             }
 
-            // $to_email = ['cbretusto@pricon.ph'];
+            // $to_email = ['cpagtalunan@pricon.ph'];
             // $cc_email = ['cpagtalunan@pricon.ph'];
 
 
@@ -559,7 +566,7 @@ class QCPreshipmentController extends Controller
                 $message->cc($cc_email);
                 // $message->bcc('cpagtalunan@pricon.ph');
                 $message->bcc('mrronquez@pricon.ph');
-                $message->bcc('cbretusto@pricon.ph');
+                $message->bcc('cpagtalunan@pricon.ph');
 
                 $message->subject("Online Preshipment Inspector Approval-".$packing_ctrl_num);
             });
